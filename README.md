@@ -130,4 +130,4 @@ MIT License • Created by [rpatty-dev](https://github.com/rpatty-dev)
 
 ---
 
-Built with help from [Nitech](https://nitech.dev).
+Built with help from [Percy](https://percyweb.space).
